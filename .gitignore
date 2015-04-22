@@ -7,3 +7,5 @@
 docs/_build/
 /build
 /dist/
+config.bat
+node_modules
